@@ -406,4 +406,3 @@ Ideas to take it further:
 
 ---
 
-*Built with ❤️ — FraudSentinel AI v2.4.1*
